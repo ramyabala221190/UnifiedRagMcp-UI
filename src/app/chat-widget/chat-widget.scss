@@ -1,0 +1,80 @@
+.chat-main {
+  border: 1px solid #343a40;
+  width:500px;
+  height: 550px;
+}
+
+div.message-parent-container{
+  display:flex;
+  flex-wrap: nowrap;
+}
+
+div.message-container{
+  max-width: 90%; 
+  display:flex;
+  flex-direction: column;
+  font-size: 0.9rem;
+  overflow-y: clip;
+  overflow-x: auto;
+}
+
+.chat-body {
+  background-color: #121212;
+  display:flex;
+  flex-direction: column;
+
+  div.waiting-for-receipt{
+    align-self: center;
+  }
+
+}
+
+ textarea{
+    overflow: hidden;
+  }
+
+/* Custom scrollbar styling for a cleaner dark UI */
+.chat-body::-webkit-scrollbar {
+  width: 5px;
+}
+
+.chat-body::-webkit-scrollbar-thumb {
+  background-color: #343a40;
+  border-radius: 4px;
+}
+
+div.avatar{
+  align-self: flex-start;
+}
+
+svg.bi-robot{
+  color:#0d6efd;
+}
+
+div.title-container{
+  display:flex;
+  flex-direction: column;
+  align-items: flex-start;
+
+  h6.conversation-title{
+    align-self: center;
+    font-style: italic;
+    white-space-collapse: break-spaces;
+  }
+}
+
+
+
+/* Style input box focus state to match dark theme */
+.form-control {
+  &:focus {
+    background-color: #212529;
+    color: #ffffff;
+    border-color: #0d6efd;
+    box-shadow: none;
+  }
+}
+
+.form-control.ng-invalid{
+    border-color: red;
+}

@@ -1,0 +1,22 @@
+div.chat-sidebar{
+    width:300px;
+    height:550px;
+}
+
+button {
+    text-align: center;
+    font-style: italic;
+    cursor: pointer;
+}
+
+button.convActive {
+    background-color: rgb(13, 110, 253) !important;
+    border-radius: 10px;
+    padding:10px !important;
+}
+
+.conversation{
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}

@@ -1,0 +1,24 @@
+
+div#sidebarCollapse{
+    display:flex;
+}
+
+div.side-bar {
+    gap: 10px;
+
+    a {
+        padding: 10px;
+    }
+
+    a.active {
+        background-color: blueviolet;
+    }
+}
+
+svg.bi-bootstrap-reboot {
+    fill: white;
+}
+
+svg.bi-robot {
+    fill: yellow;
+}
