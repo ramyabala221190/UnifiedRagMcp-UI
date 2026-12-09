@@ -11,6 +11,8 @@ Add  "externalDependencies": ["marked-katex-extension"], to architect.build.opti
 
 # Below is a short demo of how the app works.
 
-![short demo](docs/rag-mcp-demo.mp4)
+https://github.com/user-attachments/assets/e7926788-33a4-452a-b5d3-6ee9b8c2d9d9
+
+
 
 
