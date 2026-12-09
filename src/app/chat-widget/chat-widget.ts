@@ -7,10 +7,11 @@ import { Conversation, ConversationMessage } from '../models/chat';
 import { ChatService } from '../services/chat';
 import { CommonModule } from '@angular/common';
 import { Resize } from '../directives/resize';
+import { MarkdownComponent } from 'ngx-markdown';
 
 @Component({
   selector: 'app-chat-widget',
-  imports: [FormsModule, CommonModule, Resize,ReactiveFormsModule],
+  imports: [FormsModule, CommonModule, Resize,ReactiveFormsModule,MarkdownComponent],
   templateUrl: './chat-widget.html',
   styleUrl: './chat-widget.scss',
 })

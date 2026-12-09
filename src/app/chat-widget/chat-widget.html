@@ -103,7 +103,8 @@
           'bg-primary text-white': msg.role === 'user',
         }"
       >
-        <div class="message-text">{{ msg.text }}</div>
+       <markdown [data]="msg.text" (ready)="scrollToContainerBottom()"></markdown>
+        <!-- <div class="message-text">{{ msg.text }}</div> -->
         <div class="text-end mt-1">
           <small
             [ngClass]="{
